@@ -1,7 +1,0 @@
-flask
-flask-cors
-flask-cors
-insightface
-onnxruntime
-numpy
-requests
